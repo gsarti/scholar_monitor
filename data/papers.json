@@ -912,15 +912,19 @@
       {
         "date": "2026-12-05",
         "count": 1110
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1114
       }
     ],
     "citations_per_year": {
       "2024": 5,
       "2025": 321,
-      "2026": 776
+      "2026": 780
     },
-    "citations_per_year_count": 1110,
-    "citations_per_year_updated": "2026-12-03"
+    "citations_per_year_count": 1114,
+    "citations_per_year_updated": "2026-12-06"
   },
   {
     "id": "sK0B_08AAAAJ:M3ejUd6NZC8C",
@@ -1834,6 +1838,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 222
+      },
+      {
+        "date": "2026-12-06",
         "count": 222
       }
     ],
@@ -2758,14 +2766,18 @@
       {
         "date": "2026-12-05",
         "count": 137
+      },
+      {
+        "date": "2026-12-06",
+        "count": 139
       }
     ],
     "citations_per_year": {
       "2025": 2,
-      "2026": 133
+      "2026": 135
     },
-    "citations_per_year_count": 137,
-    "citations_per_year_updated": "2026-12-03"
+    "citations_per_year_count": 139,
+    "citations_per_year_updated": "2026-12-06"
   },
   {
     "id": "sK0B_08AAAAJ:hqOjcs7Dif8C",
@@ -3679,6 +3691,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 135
+      },
+      {
+        "date": "2026-12-06",
         "count": 135
       }
     ],
@@ -4603,6 +4619,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 125
+      },
+      {
+        "date": "2026-12-06",
         "count": 125
       }
     ],
@@ -5529,15 +5549,19 @@
       {
         "date": "2026-12-05",
         "count": 111
+      },
+      {
+        "date": "2026-12-06",
+        "count": 113
       }
     ],
     "citations_per_year": {
       "2024": 3,
       "2025": 32,
-      "2026": 75
+      "2026": 77
     },
-    "citations_per_year_count": 111,
-    "citations_per_year_updated": "2026-12-03"
+    "citations_per_year_count": 113,
+    "citations_per_year_updated": "2026-12-06"
   },
   {
     "id": "sK0B_08AAAAJ:WF5omc3nYNoC",
@@ -6451,6 +6475,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 66
+      },
+      {
+        "date": "2026-12-06",
         "count": 66
       }
     ],
@@ -7377,6 +7405,10 @@
       {
         "date": "2026-12-05",
         "count": 65
+      },
+      {
+        "date": "2026-12-06",
+        "count": 65
       }
     ],
     "citations_per_year": {
@@ -8299,6 +8331,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 45
+      },
+      {
+        "date": "2026-12-06",
         "count": 45
       }
     ],
@@ -9223,6 +9259,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 39
+      },
+      {
+        "date": "2026-12-06",
         "count": 39
       }
     ],
@@ -10149,6 +10189,10 @@
       {
         "date": "2026-12-05",
         "count": 36
+      },
+      {
+        "date": "2026-12-06",
+        "count": 36
       }
     ],
     "citations_per_year": {
@@ -11073,16 +11117,20 @@
       {
         "date": "2026-12-05",
         "count": 32
+      },
+      {
+        "date": "2026-12-06",
+        "count": 33
       }
     ],
     "citations_per_year": {
       "2023": 1,
       "2024": 8,
       "2025": 12,
-      "2026": 11
+      "2026": 12
     },
-    "citations_per_year_count": 32,
-    "citations_per_year_updated": "2026-10-16"
+    "citations_per_year_count": 33,
+    "citations_per_year_updated": "2026-12-06"
   },
   {
     "id": "sK0B_08AAAAJ:3fE2CSJIrl8C",
@@ -11996,6 +12044,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 23
+      },
+      {
+        "date": "2026-12-06",
         "count": 23
       }
     ],
@@ -12921,6 +12973,10 @@
       {
         "date": "2026-12-05",
         "count": 22
+      },
+      {
+        "date": "2026-12-06",
+        "count": 23
       }
     ],
     "citations_per_year": {
@@ -12928,10 +12984,11 @@
       "2022": 9,
       "2023": 1,
       "2024": 6,
-      "2025": 5
+      "2025": 5,
+      "2026": 1
     },
-    "citations_per_year_count": 22,
-    "citations_per_year_updated": "2026-10-01"
+    "citations_per_year_count": 23,
+    "citations_per_year_updated": "2026-12-06"
   },
   {
     "id": "sK0B_08AAAAJ:IWHjjKOFINEC",
@@ -13845,6 +13902,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 14
+      },
+      {
+        "date": "2026-12-06",
         "count": 14
       }
     ],
@@ -14768,6 +14829,10 @@
       {
         "date": "2026-12-05",
         "count": 13
+      },
+      {
+        "date": "2026-12-06",
+        "count": 13
       }
     ],
     "citations_per_year": {
@@ -15690,6 +15755,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 13
+      },
+      {
+        "date": "2026-12-06",
         "count": 13
       }
     ],
@@ -16617,6 +16686,10 @@
       {
         "date": "2026-12-05",
         "count": 13
+      },
+      {
+        "date": "2026-12-06",
+        "count": 13
       }
     ],
     "citations_per_year": {
@@ -17543,6 +17616,10 @@
       {
         "date": "2026-12-05",
         "count": 12
+      },
+      {
+        "date": "2026-12-06",
+        "count": 12
       }
     ],
     "citations_per_year": {
@@ -18251,6 +18328,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 10
+      },
+      {
+        "date": "2026-12-06",
         "count": 10
       }
     ],
@@ -19172,6 +19253,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 10
+      },
+      {
+        "date": "2026-12-06",
         "count": 10
       }
     ],
@@ -20096,6 +20181,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 10
+      },
+      {
+        "date": "2026-12-06",
         "count": 10
       }
     ],
@@ -21022,6 +21111,10 @@
       {
         "date": "2026-12-05",
         "count": 9
+      },
+      {
+        "date": "2026-12-06",
+        "count": 9
       }
     ],
     "citations_per_year": {
@@ -21944,6 +22037,10 @@
       {
         "date": "2026-12-05",
         "count": 8
+      },
+      {
+        "date": "2026-12-06",
+        "count": 8
       }
     ],
     "citations_per_year": {
@@ -22864,6 +22961,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 8
+      },
+      {
+        "date": "2026-12-06",
         "count": 8
       }
     ],
@@ -23786,6 +23887,10 @@
       {
         "date": "2026-12-05",
         "count": 7
+      },
+      {
+        "date": "2026-12-06",
+        "count": 7
       }
     ],
     "citations_per_year": {
@@ -24706,6 +24811,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 7
+      },
+      {
+        "date": "2026-12-06",
         "count": 7
       }
     ],
@@ -25628,6 +25737,10 @@
       {
         "date": "2026-12-05",
         "count": 7
+      },
+      {
+        "date": "2026-12-06",
+        "count": 7
       }
     ],
     "citations_per_year": {
@@ -26549,6 +26662,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 7
+      },
+      {
+        "date": "2026-12-06",
         "count": 7
       }
     ],
@@ -27474,6 +27591,10 @@
       {
         "date": "2026-12-05",
         "count": 5
+      },
+      {
+        "date": "2026-12-06",
+        "count": 5
       }
     ],
     "citations_per_year": {
@@ -28196,6 +28317,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 4
+      },
+      {
+        "date": "2026-12-06",
         "count": 4
       }
     ],
@@ -29118,6 +29243,10 @@
       {
         "date": "2026-12-05",
         "count": 4
+      },
+      {
+        "date": "2026-12-06",
+        "count": 4
       }
     ],
     "citations_per_year": {
@@ -30038,6 +30167,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 4
+      },
+      {
+        "date": "2026-12-06",
         "count": 4
       }
     ],
@@ -30962,6 +31095,10 @@
       {
         "date": "2026-12-05",
         "count": 3
+      },
+      {
+        "date": "2026-12-06",
+        "count": 3
       }
     ],
     "citations_per_year": {
@@ -31882,6 +32019,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 3
+      },
+      {
+        "date": "2026-12-06",
         "count": 3
       }
     ],
@@ -32804,6 +32945,10 @@
       {
         "date": "2026-12-05",
         "count": 3
+      },
+      {
+        "date": "2026-12-06",
+        "count": 3
       }
     ],
     "citations_per_year": {
@@ -33725,6 +33870,10 @@
       {
         "date": "2026-12-05",
         "count": 3
+      },
+      {
+        "date": "2026-12-06",
+        "count": 3
       }
     ],
     "citations_per_year": {
@@ -33858,6 +34007,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
         "count": 2
       }
     ],
@@ -34603,6 +34756,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
         "count": 2
       }
     ],
@@ -35525,6 +35682,10 @@
       {
         "date": "2026-12-05",
         "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "count": 2
       }
     ],
     "citations_per_year": {
@@ -36446,6 +36607,10 @@
       {
         "date": "2026-12-05",
         "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "count": 2
       }
     ],
     "citations_per_year": {
@@ -36938,6 +37103,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 1
+      },
+      {
+        "date": "2026-12-06",
         "count": 1
       }
     ],
@@ -37860,6 +38029,10 @@
       {
         "date": "2026-12-05",
         "count": 1
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1
       }
     ],
     "citations_per_year": {
@@ -38780,6 +38953,10 @@
       },
       {
         "date": "2026-12-05",
+        "count": 1
+      },
+      {
+        "date": "2026-12-06",
         "count": 1
       }
     ],
@@ -39702,11 +39879,15 @@
       {
         "date": "2026-12-05",
         "count": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0
       }
     ],
     "citations_per_year": {},
     "citations_per_year_count": 0,
-    "citations_per_year_updated": "2026-12-05"
+    "citations_per_year_updated": "2026-12-06"
   },
   {
     "id": "sK0B_08AAAAJ:xtRiw3GOFMkC",
@@ -39793,11 +39974,15 @@
       {
         "date": "2026-12-05",
         "count": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0
       }
     ],
     "citations_per_year": {},
     "citations_per_year_count": 0,
-    "citations_per_year_updated": "2026-12-05"
+    "citations_per_year_updated": "2026-12-06"
   },
   {
     "id": "sK0B_08AAAAJ:bFI3QPDXJZMC",
@@ -40164,11 +40349,15 @@
       {
         "date": "2026-12-05",
         "count": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0
       }
     ],
     "citations_per_year": {},
     "citations_per_year_count": 0,
-    "citations_per_year_updated": "2026-12-05"
+    "citations_per_year_updated": "2026-12-06"
   },
   {
     "id": "sK0B_08AAAAJ:b0M2c_1WBrUC",
@@ -40323,11 +40512,15 @@
       {
         "date": "2026-12-05",
         "count": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0
       }
     ],
     "citations_per_year": {},
     "citations_per_year_count": 0,
-    "citations_per_year_updated": "2026-12-05"
+    "citations_per_year_updated": "2026-12-06"
   },
   {
     "id": "sK0B_08AAAAJ:RHpTSmoSYBkC",
