@@ -531,8 +531,8 @@
     "source": "https://aisel.aisnet.org/pacis2026/ai_ml/ai_ml/17/"
   },
   "https://algointellect.org/index.php/jaia/article/view/2": {
-    "checked_at": "2026-11-30",
-    "name": null,
+    "checked_at": "2026-12-07",
+    "name": "Journal of Algorithmic Intelligence and Applications",
     "source": "https://algointellect.org/index.php/jaia/article/view/2"
   },
   "https://apa.dipsco.unitn.it/evalita2026/15.pdf": {
@@ -671,6 +671,10 @@
     "name": null,
     "source": "https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14677"
   },
+  "https://books.google.com/books?hl=en&lr=&id=-y8REgAAQBAJ&oi=fnd&pg=PA2003&ots=xrY5PoT1pt&sig=vXMkKus32CGwOeumv7yfC8uzi3I": {
+    "checked_at": "2026-12-07",
+    "name": null
+  },
   "https://books.google.com/books?hl=en&lr=&id=3jPKEQAAQBAJ&oi=fnd&pg=PA485&ots=_JghJroEtp&sig=Nj3ENEzM20L1bPVn40GQgQysaWY": {
     "checked_at": "2026-12-04",
     "name": null
@@ -712,7 +716,7 @@
     "name": null
   },
   "https://clic2026.unipa.it/wp-content/uploads/2026/09/24_main_long.pdf": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-07",
     "name": null
   },
   "https://cruxevals.com/open-world-evaluations.pdf": {
@@ -882,6 +886,11 @@
     "checked_at": "2026-11-14",
     "name": "Proceedings of the 19th ACM Workshop on Artificial Intelligence and Security",
     "source": "https://api.crossref.org/works/10.1145/3847352.3848109"
+  },
+  "https://dl.acm.org/doi/pdf/10.1145/3821244.3821380": {
+    "checked_at": "2026-12-07",
+    "name": "Proceedings of the 2026 12th International Conference on Computing and Artificial Intelligence",
+    "source": "https://api.crossref.org/works/10.1145/3821244.3821380"
   },
   "https://dspace.bracu.ac.bd/xmlui/handle/10361/27391": {
     "checked_at": "2026-12-04",
@@ -1111,7 +1120,7 @@
     "source": "https://ieeexplore.ieee.org/abstract/document/11794480/"
   },
   "https://ieeexplore.ieee.org/abstract/document/11795570/": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-07",
     "name": null,
     "source": "https://ieeexplore.ieee.org/abstract/document/11795570/"
   },
@@ -1277,7 +1286,7 @@
     "source": "https://api.crossref.org/works/10.1007/978-3-032-06264-2"
   },
   "https://link.springer.com/content/pdf/10.1007/s42114-026-02165-z_reference.pdf": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-07",
     "error": "HTTPError",
     "name": null,
     "source": "https://api.crossref.org/works/10.1007/s42114-026-02165-z_reference"
@@ -1403,7 +1412,7 @@
     "name": null
   },
   "https://openreview.net/forum?id=NIwL22qGYy": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-07",
     "name": null
   },
   "https://openreview.net/forum?id=Sx5Qth8Wmz": {
@@ -1427,7 +1436,7 @@
     "name": null
   },
   "https://openreview.net/forum?id=cs7f8WAg7q": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-07",
     "name": null
   },
   "https://openreview.net/forum?id=eVpMzC0bZs": {
@@ -1447,7 +1456,7 @@
     "name": null
   },
   "https://openreview.net/forum?id=mWOGkdnMZp": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-07",
     "name": null
   },
   "https://openreview.net/forum?id=mYzIBNy0LN": {
@@ -1854,6 +1863,10 @@
     "name": null,
     "source": "https://tesidottorato.depositolegale.it/handle/20.500.14242/386016"
   },
+  "https://tommasod.github.io/files/papers/2026_ARMADA___New_Frontiers_in_Explainability_for_Large_Language_Models.pdf": {
+    "checked_at": "2026-12-07",
+    "name": null
+  },
   "https://trec.nist.gov/pubs/trec34/papers/UvA.ragtime.pdf": {
     "checked_at": "2026-12-04",
     "name": null
@@ -2103,13 +2116,13 @@
     "source": "https://www.preprints.org/manuscript/202610.1867"
   },
   "https://www.preprints.org/manuscript/202610.2861": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-07",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202610.2861"
   },
   "https://www.preprints.org/manuscript/202611.2405": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-07",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202611.2405"
@@ -2143,7 +2156,7 @@
     "source": "https://www.research-collection.ethz.ch/bitstreams/f4073b47-2050-4194-8540-a8a43eaf8ecb/download"
   },
   "https://www.research-collection.ethz.ch/items/45e07812-8083-4cfe-9161-0afc2da1948b": {
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-07",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.research-collection.ethz.ch/items/45e07812-8083-4cfe-9161-0afc2da1948b"
