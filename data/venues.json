@@ -1410,7 +1410,7 @@
     "name": null
   },
   "https://openreview.net/forum?id=20lTANRDAz": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "name": null
   },
   "https://openreview.net/forum?id=3x89U8nvoE": {
@@ -1502,7 +1502,7 @@
     "name": null
   },
   "https://openreview.net/forum?id=mYzIBNy0LN": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "name": null
   },
   "https://openreview.net/forum?id=nDHs6Q4a9b": {
@@ -1718,11 +1718,11 @@
     "source": "https://api.crossref.org/works/10.1021/acs.jcim.6c00677"
   },
   "https://pys8vc40ox3z7qxp.public.blob.vercel-storage.com/files/3903839bf1aa4674-95ee-4054-87da-14f41117bd52-Sisyphus-in-the-loop_-What-Makes-an-LLM-Persist_.pdf": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "name": null
   },
   "https://pys8vc40ox3z7qxp.public.blob.vercel-storage.com/submissions/ai-collusion-research-sprint-2026-10-23-to-2026-10-25/paper-lF7wTCzq4YUCf2OcdIrtrIdUSdUuSa.pdf": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "name": null
   },
   "https://rave.ohiolink.edu/etdc/view?acc_num=osu1773715796512155": {
@@ -1787,7 +1787,7 @@
     "source": "https://search.proquest.com/openview/1609e728e6a8c2e860a486855b778a2e/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
   "https://search.proquest.com/openview/2e140c550a7e91b600709bafc9cb37a1/1?pq-origsite=gscholar&cbl=18750&diss=y": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "name": null,
     "source": "https://search.proquest.com/openview/2e140c550a7e91b600709bafc9cb37a1/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
@@ -1836,7 +1836,7 @@
     "source": "https://search.proquest.com/openview/ab4a38401b34d33c46c9a323884df2a5/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
   "https://search.proquest.com/openview/bd5d53acb0c2c3a344b1479b7a7fde28/1?pq-origsite=gscholar&cbl=18750&diss=y": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "name": null,
     "source": "https://search.proquest.com/openview/bd5d53acb0c2c3a344b1479b7a7fde28/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
@@ -1849,6 +1849,11 @@
     "checked_at": "2026-12-18",
     "name": null,
     "source": "https://search.proquest.com/openview/cf44b9f1fdb3aedc318bb43bfec2a592/1?pq-origsite=gscholar&cbl=18750&diss=y"
+  },
+  "https://search.proquest.com/openview/d52822c7f683022d682f9193174afd74/1?pq-origsite=gscholar&cbl=18750&diss=y": {
+    "checked_at": "2026-12-22",
+    "name": null,
+    "source": "https://search.proquest.com/openview/d52822c7f683022d682f9193174afd74/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
   "https://search.proquest.com/openview/f1fdfd20a0a9a7db59774e9b3966f9aa/1?pq-origsite=gscholar&cbl=18750&diss=y": {
     "checked_at": "2026-12-18",
@@ -1992,7 +1997,7 @@
     "source": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:2059679"
   },
   "https://www.diva-portal.org/smash/record.jsf?pid=diva2:2115427": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "name": null,
     "source": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:2115427"
   },
@@ -2001,7 +2006,7 @@
     "name": null
   },
   "https://www.emerald.com/ftinr/article-abstract/20/5/381/1405849": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.emerald.com/ftinr/article-abstract/20/5/381/1405849"
@@ -2163,13 +2168,13 @@
     "source": "https://www.preprints.org/manuscript/202610.0435"
   },
   "https://www.preprints.org/manuscript/202610.0519": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202610.0519"
   },
   "https://www.preprints.org/manuscript/202610.0808": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202610.0808"
@@ -2217,7 +2222,7 @@
     "source": "https://www.preprints.org/manuscript/202612.0809"
   },
   "https://www.preprints.org/manuscript/202612.1353": {
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-22",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202612.1353"
