@@ -4,7 +4,7 @@
     "name": null
   },
   "http://injoere.com/index.php/injoere/article/view/2156": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "name": null
   },
   "http://ojs.iscram.org/index.php/Proceedings/article/view/228": {
@@ -677,7 +677,7 @@
     "source": "https://api.crossref.org/works/10.1111/bju.16873"
   },
   "https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14677": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "name": null,
     "source": "https://bonndoc.ulb.uni-bonn.de/xmlui/handle/20.500.11811/14677"
   },
@@ -1102,7 +1102,7 @@
     "source": "https://ieeexplore.ieee.org/abstract/document/11699070/"
   },
   "https://ieeexplore.ieee.org/abstract/document/11736957/": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "name": null,
     "source": "https://ieeexplore.ieee.org/abstract/document/11736957/"
   },
@@ -1406,7 +1406,7 @@
     "source": "https://openresearch-repository.anu.edu.au/entities/publication/994a9e4c-e3ae-43f7-aab0-b7ceca3e2113"
   },
   "https://openreview.net/forum?id=0QJyU7Bb8Y": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "name": null
   },
   "https://openreview.net/forum?id=20lTANRDAz": {
@@ -1542,7 +1542,7 @@
     "name": null
   },
   "https://openreview.net/forum?noteId=05PBsdtEdT": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "name": null
   },
   "https://openreview.net/forum?noteId=LkGLco3yWF": {
@@ -1756,7 +1756,7 @@
     "source": "https://repository.gatech.edu/entities/publication/c610d5ee-98d1-41bc-9a81-e13e4723637e"
   },
   "https://repository.ihu.gr/items/fab59d03-2f30-455d-9b47-bf214f6c91c9": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "error": "HTTPError",
     "name": null,
     "source": "https://repository.ihu.gr/items/fab59d03-2f30-455d-9b47-bf214f6c91c9"
@@ -1772,7 +1772,7 @@
     "source": "https://s-space.snu.ac.kr/handle/10371/233855"
   },
   "https://search.proquest.com/openview/0962b423bc009f73911e004e23a5737e/1?pq-origsite=gscholar&cbl=2061777": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "name": null,
     "source": "https://search.proquest.com/openview/0962b423bc009f73911e004e23a5737e/1?pq-origsite=gscholar&cbl=2061777"
   },
@@ -1841,7 +1841,7 @@
     "source": "https://search.proquest.com/openview/bd5d53acb0c2c3a344b1479b7a7fde28/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
   "https://search.proquest.com/openview/cee81db8fb0095677ad63138fe09179e/1?pq-origsite=gscholar&cbl=18750&diss=y": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "name": null,
     "source": "https://search.proquest.com/openview/cee81db8fb0095677ad63138fe09179e/1?pq-origsite=gscholar&cbl=18750&diss=y"
   },
@@ -2002,7 +2002,7 @@
     "source": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:2115427"
   },
   "https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/231/001.2026.issue-231-en.pdf": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "name": null
   },
   "https://www.emerald.com/ftinr/article-abstract/20/5/381/1405849": {
@@ -2233,6 +2233,10 @@
     "name": null,
     "source": "https://www.preprints.org/manuscript/202612.1776"
   },
+  "https://www.primerapp.com/analystagi/AnalystAGI_1_0.pdf": {
+    "checked_at": "2026-12-24",
+    "name": null
+  },
   "https://www.raco.cat/index.php/TSC/article/view/980000009409": {
     "checked_at": "2026-10-02",
     "name": "Treballs de sociolingüística catalana",
@@ -2386,7 +2390,7 @@
     "source": "https://api.crossref.org/works/10.4324/9781003271314-25/post-editing-quality-automation-translation-market-david-orrego-carmona-samuel-l%C3%A4ubli"
   },
   "https://www.tdx.cat/handle/10803/698918": {
-    "checked_at": "2026-12-17",
+    "checked_at": "2026-12-24",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.tdx.cat/handle/10803/698918"
