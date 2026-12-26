@@ -525,7 +525,7 @@
     "source": "https://aisel.aisnet.org/ecis2026/resp_AI/resp_AI/7/"
   },
   "https://aisel.aisnet.org/icis2026/security/security/15/": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null,
     "source": "https://aisel.aisnet.org/icis2026/security/security/15/"
   },
@@ -703,7 +703,7 @@
     "name": null
   },
   "https://books.google.com/books?hl=en&lr=&id=Aw0iEgAAQBAJ&oi=fnd&pg=PR3&ots=fC88euY2Zi&sig=24vty6Dgc3a-fIqQ9iX-lxdODHI": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null
   },
   "https://books.google.com/books?hl=en&lr=&id=DeDCEQAAQBAJ&oi=fnd&pg=PA77&ots=SwIbtaldqG&sig=YoGL_q0z9nnqcrvxdGQq1Xaajk0": {
@@ -723,7 +723,7 @@
     "name": null
   },
   "https://cdn.amazon.science/06/02/46c7e444450b8b44186904e853d7/scipub-approval152134-50035516-testtime-augmentation-for-llms-where-to-inject-diversity-at-inference-time.pdf": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null
   },
   "https://cdn.amazon.science/96/54/5f11b00d46329111a49e2285ef1f/scipub-approval152129-44354875-rethinking-gold-standards-coevolving-benchmarks-and-agents-for-deep-research-factuality.pdf": {
@@ -777,7 +777,7 @@
     "source": "https://api.crossref.org/works/10.1162/TACL.a.64/134745"
   },
   "https://discovery.dundee.ac.uk/ws/portalfiles/portal/182970605/PhD_Thesis_final.pdf": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null
   },
   "https://dl.acm.org/doi/abs/10.1016/j.jss.2026.112852": {
@@ -1009,11 +1009,11 @@
     "source": "https://heisenpub.com/index.php/ACSBSS/article/view/2026-08-04"
   },
   "https://huggingface.co/datasets/sarathkavuru/anthroly-research/resolve/main/papers/contamination-resistant-agent-benchmarks/main.pdf": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null
   },
   "https://huggingface.co/datasets/sarathkavuru/anthroly-research/resolve/main/papers/expert-annotated-data-post-training/main.pdf": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null
   },
   "https://ieeexplore.ieee.org/abstract/document/11084299/": {
@@ -1102,7 +1102,7 @@
     "source": "https://ieeexplore.ieee.org/abstract/document/11691368/"
   },
   "https://ieeexplore.ieee.org/abstract/document/11699070/": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null,
     "source": "https://ieeexplore.ieee.org/abstract/document/11699070/"
   },
@@ -1112,7 +1112,7 @@
     "source": "https://ieeexplore.ieee.org/abstract/document/11736957/"
   },
   "https://ieeexplore.ieee.org/abstract/document/11776905/": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null,
     "source": "https://ieeexplore.ieee.org/abstract/document/11776905/"
   },
@@ -1127,7 +1127,7 @@
     "source": "https://ieeexplore.ieee.org/abstract/document/11779666/"
   },
   "https://ieeexplore.ieee.org/abstract/document/11782373/": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null,
     "source": "https://ieeexplore.ieee.org/abstract/document/11782373/"
   },
@@ -1177,7 +1177,7 @@
     "source": "https://iris.uniroma1.it/handle/11573/1764443"
   },
   "https://iris.uniroma1.it/handle/11573/1778403": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null,
     "source": "https://iris.uniroma1.it/handle/11573/1778403"
   },
@@ -1192,7 +1192,7 @@
     "source": "https://iris.unitn.it/handle/11572/465130"
   },
   "https://journal-of-applied-research.org/archives/2024/linguistique-predictive-italien-2026-FR.pdf": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null
   },
   "https://journal.austrodemika.org/index.php/itj/article/view/401": {
@@ -1347,7 +1347,7 @@
     "source": "https://mediatum.ub.tum.de/1783572"
   },
   "https://mediatum.ub.tum.de/1859090": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "error": "HTTPError",
     "name": null,
     "source": "https://mediatum.ub.tum.de/1859090"
@@ -1437,7 +1437,7 @@
     "name": null
   },
   "https://openreview.net/forum?id=Af1nxwfqB4": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null
   },
   "https://openreview.net/forum?id=E2jGVaMUDC": {
@@ -1481,7 +1481,7 @@
     "name": null
   },
   "https://openreview.net/forum?id=a524oxDsQo": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null
   },
   "https://openreview.net/forum?id=cs7f8WAg7q": {
@@ -1658,7 +1658,7 @@
     "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7603518"
   },
   "https://pelayananpasca.ipb.ac.id/administrasi2020/public/Ujian/M0503241031/Artikel_Jurnal_Ilmiah/01_Revision2_Jurnal_Ikhlas_TEMPLATE_ISI_VOL7-I.pdf": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null
   },
   "https://periodicos.ufmg.br/index.php/kriterion/article/view/59382": {
@@ -1766,7 +1766,7 @@
     "source": "https://repository.ihu.gr/items/fab59d03-2f30-455d-9b47-bf214f6c91c9"
   },
   "https://repositum.tuwien.at/handle/20.500.12708/233710": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null,
     "source": "https://repositum.tuwien.at/handle/20.500.12708/233710"
   },
@@ -1917,7 +1917,7 @@
     "source": "https://tesidottorato.depositolegale.it/handle/20.500.14242/364917"
   },
   "https://tesidottorato.depositolegale.it/handle/20.500.14242/381666": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null,
     "source": "https://tesidottorato.depositolegale.it/handle/20.500.14242/381666"
   },
@@ -1940,7 +1940,7 @@
     "source": "https://ualberta.scholaris.ca/items/1005844f-ab41-479b-aec7-620fcc847426"
   },
   "https://upcommons.upc.edu/entities/publication/431fb2a6-10be-4be5-b879-192a8e2a5673": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "error": "HTTPError",
     "name": null,
     "source": "https://upcommons.upc.edu/entities/publication/431fb2a6-10be-4be5-b879-192a8e2a5673"
@@ -1964,6 +1964,11 @@
   "https://vllm-semantic-router.com/zh-Hans/vision-paper.pdf": {
     "checked_at": "2026-12-25",
     "name": null
+  },
+  "https://webthesis.biblio.polito.it/43344/": {
+    "checked_at": "2026-12-26",
+    "name": null,
+    "source": "https://webthesis.biblio.polito.it/43344/"
   },
   "https://www.aidaresearch.ai/papers/hayes-2026-correctness-not-cognition.pdf": {
     "checked_at": "2026-12-25",
@@ -2020,7 +2025,7 @@
     "source": "https://api.crossref.org/works/10.3389/frai.2025.1730614/full"
   },
   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1900073/full": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "error": "HTTPError",
     "name": null,
     "source": "https://api.crossref.org/works/10.3389/fpsyg.2026.1900073/full"
@@ -2046,7 +2051,7 @@
     "source": "https://www.igi-global.com/chapter/potential-curriculum-models-for-intentionally-incorporating-generative-ai-in-higher-education/392157"
   },
   "https://www.intechopen.com/online-first/1261859": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null,
     "source": "https://www.intechopen.com/online-first/1261859"
   },
@@ -2182,7 +2187,7 @@
     "source": "https://www.preprints.org/manuscript/202610.0808"
   },
   "https://www.preprints.org/manuscript/202610.1867": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202610.1867"
@@ -2212,13 +2217,13 @@
     "source": "https://www.preprints.org/manuscript/202612.0284"
   },
   "https://www.preprints.org/manuscript/202612.0598": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202612.0598"
   },
   "https://www.preprints.org/manuscript/202612.0809": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "error": "HTTPError",
     "name": null,
     "source": "https://www.preprints.org/manuscript/202612.0809"
@@ -2245,7 +2250,7 @@
     "source": "https://www.raco.cat/index.php/TSC/article/view/980000009409"
   },
   "https://www.repository.cam.ac.uk/items/272cac85-673b-41df-ae02-18c6e8d4f3a5": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "error": "TimeoutError",
     "name": null,
     "source": "https://www.repository.cam.ac.uk/items/272cac85-673b-41df-ae02-18c6e8d4f3a5"
@@ -2302,7 +2307,7 @@
     "name": null
   },
   "https://www.researchsquare.com/article/rs-11527734/latest": {
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "name": null,
     "source": "https://www.researchsquare.com/article/rs-11527734/latest"
   },
