@@ -2288,6 +2288,15 @@
       "h_index_recent": null,
       "i10_index": 22,
       "i10_index_recent": null
+    },
+    {
+      "date": "2027-01-02",
+      "citations": 2501,
+      "citations_recent": null,
+      "h_index": 16,
+      "h_index_recent": null,
+      "i10_index": 22,
+      "i10_index_recent": null
     }
   ],
   "citations_per_year": {
@@ -2296,7 +2305,7 @@
     "2022": 37,
     "2023": 101,
     "2024": 184,
-    "2025": 622,
-    "2026": 1512
+    "2025": 624,
+    "2026": 1520
   }
 }
